@@ -1,0 +1,67 @@
+
+
+# 📚 Assignment Questions
+
+### 1. **Number Challenge: Odd Digit Sum Loop**
+Write a program that **takes a number** and **sums all its odd digits** (ignore even digits).
+- Example: `Number = 52713 → 5 + 7 + 1 = 13`
+
+---
+
+### 2. **String Puzzle: Reverse Vowels Only**
+Given a **string**, **reverse only the vowels** (a, e, i, o, u), keeping all other characters in the same place.
+- Example: `"hello"` → `"holle"`
+
+---
+
+### 3. **Boolean Twist: Alternate True/False Pattern**
+Write a loop that **prints** `True` and `False` **alternatively** for a given **length N**.
+- Example: `N = 5` → `True, False, True, False, True`
+
+---
+
+### 4. **Decimal Calculation: Precise Average**
+Take **5 decimal inputs** from a user, and **print the average rounded to 3 decimal places**.
+
+---
+
+### 5. **String + Loop: Find Double Characters**
+Write a program to find and print all characters that **appear twice in a row** in a string.
+- Example: `"bookkeeper"` → `["o", "k", "e"]`
+
+---
+
+### 6. **Condition Check: Special Divisibility**
+Take a number input and:
+- If divisible by **2 and 3** → Print `"FizzBuzz"`
+- If divisible by only **2** → Print `"Fizz"`
+- If divisible by only **3** → Print `"Buzz"`
+- Otherwise → Print `"None"`
+
+---
+
+### 7. **Decimal + Bool: Compare Two Decimals**
+Ask the user to input two **decimal numbers**.  
+Return `True` if the first is **strictly greater** than the second **after rounding both to 2 decimal places**, else `False`.
+
+---
+
+### 8. **String Pattern: Palindrome Checker (Ignore Case)**
+Take a string input and check whether it is a **palindrome**, **ignoring case sensitivity**.
+- Example: `"Racecar"` → True
+
+---
+
+### 9. **Number Trick: Missing Number Finder**
+Given a list of numbers from **1 to N** with **one number missing**, find the missing number.
+- Example: List = `[1, 2, 4, 5]` → Output: `3`
+
+---
+
+### 10. **Loop with Condition: Complex Counter**
+Loop from 1 to 50:
+- Print `"Div3"` if divisible by 3 but not 6.
+- Print `"Div6"` if divisible by 6.
+- Print the number itself otherwise.
+
+
